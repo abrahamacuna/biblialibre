@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 197 24% 22%;
+    --card: 0 0% 100%;
+    --card-foreground: 197 24% 22%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 197 24% 22%;
+    --primary: 15 85% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 20% 96%;
+    --secondary-foreground: 197 24% 22%;
+    --muted: 40 20% 96%;
+    --muted-foreground: 200 8% 45%;
+    --accent: 40 20% 96%;
+    --accent-foreground: 197 24% 22%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 6% 85%;
+    --input: 30 6% 85%;
+    --ring: 15 85% 32%;
+    --radius: 0.25rem;
+
+    --bg-maroon: #96280c;
+    --bg-maroon-dark: #7d2109;
+    --bg-ink: #2a3c44;
+    --bg-cream: #fbfafa;
+    --bg-yellow: #edd12e;
+    --bg-yellow-soft: #f9e38a;
+    --bg-rule: #d8d4d2;
+    --bg-blue: #0b5f8a;
+    --bg-buy: #1364ac;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-public-sans), "Helvetica Neue", Arial, sans-serif;
+    color: var(--bg-ink);
+    background: #ffffff;
+  }
+}
+
+@layer components {
+  .bg-container {
+    @apply mx-auto w-full max-w-[1024px] px-4;
+  }
+
+  /* Passage typography ------------------------------------------------ */
+  .passage-text {
+    color: var(--bg-ink);
+    font-size: var(--passage-size, 17px);
+    line-height: 1.55;
+  }
+
+  .passage-text p {
+    margin-bottom: 1.15em;
+  }
+
+  .passage-text .versenum {
+    font-size: 0.62em;
+    font-weight: 700;
+    vertical-align: super;
+    line-height: 0;
+    margin-right: 0.18em;
+    color: var(--bg-ink);
+  }
+
+  .passage-text .chapternum {
+    float: left;
+    font-size: 1.65em;
+    font-weight: 700;
+    line-height: 0.95;
+    margin: 0.06em 0.22em 0 0;
+  }
+
+  .passage-text .crossref {
+    color: var(--bg-maroon);
+    font-size: 0.66em;
+    vertical-align: super;
+    line-height: 0;
+    text-decoration: none;
+  }
+
+  .passage-text .crossref:hover {
+    text-decoration: underline;
+  }
+
+  .passage-heading {
+    font-size: 1.02em;
+    font-weight: 700;
+    margin: 1.6em 0 0.75em;
+  }
+
+  .passage-heading:first-child {
+    margin-top: 0;
+  }
+
+  .link-red {
+    color: var(--bg-maroon);
+  }
+  .link-red:hover {
+    text-decoration: underline;
+  }
+
+  .icon-btn {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded transition-colors;
+  }
+  .icon-btn:hover {
+    background: rgba(150, 40, 12, 0.08);
+  }
+}
+
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
